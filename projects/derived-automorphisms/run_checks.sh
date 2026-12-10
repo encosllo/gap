@@ -1,7 +1,7 @@
 #!/bin/bash
 # Reproduces all the files in logs/, in 4 parallel processes (about 5 minutes). Usage: ./run_checks.sh
 # Each job is "<GAP assignments>|<script>|<log name>": gap/<script>.g writes logs/<log name>.log.
-cd "$(dirname "$0")"
+cd "$(dirname "$0")" || exit 1
 # logs/<this script>.txt records the machine, the software and the duration of each job.
 export INFO="logs/$(basename "$0" .sh).txt"
 machine_info() {
@@ -14,18 +14,38 @@ machine_info() {
   fi
   gap -q -c 'Print("Software: GAP ", GAPInfo.Version, ", SmallGrp ", InstalledPackageVersion("smallgrp"), "\n"); QUIT;' < /dev/null | tr -d '\r'
 }
-{ echo "Run of $(basename "$0"), 4 jobs in parallel, started $(date '+%F %T %Z')"; machine_info; echo; } > "$INFO"
+{ echo "Run of $(basename "$0"), 4 jobs in parallel, started $(date '+%F %T %Z')"; machine_info; echo; } > "$INFO" || exit 1
 start=$(date +%s)
 run_job() {
-  args="${1%%|*}"; rest="${1#*|}"; script="${rest%%|*}"; name="${rest##*|}"
+  set -o pipefail
+  local args script name output s
+  IFS='|' read -r args script name <<< "$1"
+  output=$(mktemp "logs/${name}.XXXXXX") || return 1
   echo "$(date '+%F %T') start $name"
   s=$(date +%s)
-  gap -q -c "$args" gap/lib.g "gap/$script.g" < /dev/null 2>&1 | tr -d '\r' > "logs/$name.log"
-  echo "$(date '+%F %T') end   $name"
-  printf '%-40s %4d min %2d s\n' "$name.log" $(( ($(date +%s) - s) / 60 )) $(( ($(date +%s) - s) % 60 )) >> "$INFO"
+  if gap -q --quitonbreak -c "$args" gap/lib.g "gap/$script.g" < /dev/null 2>&1 | tr -d '\r' > "$output" &&
+     awk -v script="$script" '
+       /^FAIL([[:space:]]|$)|^Error[, :]|^Syntax error/ { failed = 1 }
+       /^FAILURES / { if ($0 == "FAILURES 0") counts_ok = 1; else failed = 1 }
+       /bad = / { if ($0 ~ /bad = \[[[:space:]]*\]$/) list_ok = 1; else failed = 1 }
+       END {
+         if (script == "theorems" && !counts_ok) failed = 1
+         if (script == "section_5" && !list_ok) failed = 1
+         exit (failed || $0 != "FINAL")
+       }
+     ' "$output"; then
+    mv -- "$output" "logs/$name.log" || return 1
+    echo "$(date '+%F %T') end   $name"
+    printf '%-40s %4d min %2d s\n' "$name.log" $(( ($(date +%s) - s) / 60 )) $(( ($(date +%s) - s) % 60 )) >> "$INFO"
+  else
+    echo "Failed $name; see $output" >&2
+    printf '%-40s FAILED; see %s\n' "$name.log" "$output" >> "$INFO"
+    return 1
+  fi
 }
 export -f run_job
-xargs -P 4 -I{} bash -c 'run_job "$@"' _ {} <<JOBS
+status=0
+xargs -P 4 -I{} bash -c 'run_job "$@"' _ {} <<'JOBS' || status=$?
 nmin:=151;; nmax:=200;; skip:=[192];;|theorems|theorems_151-200
 nmin:=101;; nmax:=150;; skip:=[128];;|theorems|theorems_101-150
 nmin:=1;; nmax:=100;;|theorems|theorems_1-100
@@ -41,4 +61,5 @@ nmax:=120;;|search_theorem_6_11|search_theorem_6_11_1-120
 |proposition_6_16|proposition_6_16
 GROUPS:=[[294,9]];;|search_theorem_6_11|search_theorem_6_11_294
 JOBS
-echo "Finished $(date '+%F %T %Z'), total $(( ($(date +%s) - start) / 60 )) min" >> "$INFO"
+echo "Finished $(date '+%F %T %Z'), total $(( ($(date +%s) - start) / 60 )) min, exit status $status" >> "$INFO"
+exit "$status"

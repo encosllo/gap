@@ -12,9 +12,13 @@ T := [[1,1],[2,1],[24,12],[54,8],[60,5],[72,40],[72,41],[96,64],[96,204],
       [192,1022],[192,1024],[200,43],[200,44]];
 for p in T do
   G := SmallGroup(p[1], p[2]); Zc := Centre(G); Gp := DerivedSubgroup(G);
-  Print(p, " ", StructureDescription(G), " |DAut|=", Size(Data(G).DA),
+  derivedOrder := Size(Data(G).DA);
+  centerInIntersection := IsSubgroup(Intersection(Gp, FrattiniSubgroup(G)), Zc);
+  Assert(0, derivedOrder = 1);
+  Assert(0, centerInIntersection = (not (p in [[2,1], [120,35]])));
+  Print(p, " ", StructureDescription(G), " |DAut|=", derivedOrder,
         " Z=", StructureDescription(Zc), " G/G'=", AbelianInvariants(G),
-        " Z<=G'nPhi:", IsSubgroup(Intersection(Gp, FrattiniSubgroup(G)), Zc), "\n");
+        " Z<=G'nPhi:", centerInIntersection, "\n");
 od;
 Print("FINAL\n");
 QUIT;

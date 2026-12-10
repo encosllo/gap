@@ -3,7 +3,7 @@
 # For every group G with Phi(G) = 1 of order <= 120 (except 64 and 96),
 # write G = Z x H with Z = Z(G) and Z(H) = 1, and test
 #   Theorem C       |DAut(G)| = |Hom(H/H', Z)| |Aut(Z)| |DAut(H)|
-#   Theorem 5.3     the characterization of DAut(G) = 1
+#   Corollary 5.3   the characterization of DAut(G) = 1
 #   Corollary 5.4   DAut(G) = Aut_cent(G)  <=>  D(G) = Z(G)  <=>  DAut(H) = 1
 #   Theorem 5.5     the characterization of DAut(G) = PAut(G)
 #   Cooper          PAut(G) <= Aut_cent(G)

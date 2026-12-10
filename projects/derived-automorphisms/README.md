@@ -31,11 +31,11 @@ The runs in `logs/` were made with GAP 4.16.1. The shell script needs `bash` and
 | `gap/table_1_order_192.g` | Groups of order 192 with $\mathrm{DAut}(G)=1$ (Table 1), among those satisfying the necessary conditions of Theorem 3.2 and Corollary 3.3. |
 | `gap/table_1.g` | The columns of Table 1 and the remarks after it: $\mathrm{DAut}(G)=1$, $Z(G)$, $G/G'$ and $Z(G)\le G'\cap\Phi(G)$ for the 28 groups. |
 | `gap/example_4_8.g` | Example 4.8: builds the group $E$ of order 54 and checks its claims. |
-| `gap/section_5.g` | Section 5: checks Theorem C, Theorem 5.3, Corollary 5.4 and Theorem 5.5 for the Frattini-free groups of order at most 120 (except 64 and 96). |
+| `gap/section_5.g` | Section 5: checks Theorem C, Corollaries 5.3 and 5.4 and Theorem 5.5 for the Frattini-free groups of order at most 120 (except 64 and 96). |
 | `gap/example_after_corollary_6_6.g` | Example after Corollary 6.6: $\mathrm{DAut}(S_3\times(C_7\rtimes C_3))$. |
 | `gap/theorem_6_11.g` | Theorem 6.11 and Corollaries 6.12 and 6.13: $\mathrm{DAut}(K^n)$ and $D(K^n)$ for dihedral groups, Frobenius groups, $A_4$ and $S_3$. |
 | `gap/example_6_14.g` | Example 6.14: $K=$ `SmallGroup(100,10)`. |
-| `gap/proposition_6_16.g` | Proposition 6.16: $K=D_{14}\times(C_7\rtimes C_3)=$ `SmallGroup(294,9)`. |
+| `gap/proposition_6_16.g` | Proposition 6.16 for $p=7$: $K=D_{14}\times(C_7\rtimes C_3)=$ `SmallGroup(294,9)`. |
 | `gap/remark_8_3.g` | Remark 8.3: groups attaining the bound of Theorem 8.1. |
 | `gap/search_theorem_6_11.g` | Exploratory search related to Theorem 6.11 (see below). |
 | `run_checks.sh` | Reproduces all the files in `logs/`. |
@@ -57,6 +57,8 @@ To reproduce all the logs (4 parallel processes, about 5 minutes):
 ```
 ./run_checks.sh
 ```
+
+A run returns a nonzero status if a job fails. Each job replaces its log only after GAP succeeds, the output ends in `FINAL`, and the reported failure checks pass. A failed job prints the path to its diagnostic output. Machine details, software versions, job durations and the overall exit status are recorded in `logs/run_checks.txt`.
 
 Output lines:
 - `theorems.g`: `FAIL <tag> [n, i]` for every failure of a statement (there are none). The last lines list
