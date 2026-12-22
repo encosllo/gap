@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below and this software."
+title: "GAP code for \"The noninner automorphism conjecture for finite p-groups\""
+type: software
+authors:
+  - family-names: Gong
+    given-names: Lü
+    affiliation: "School of Mathematics and Statistics, Nantong University, China"
+  - family-names: Chen
+    given-names: Jiaye
+    affiliation: "School of Mathematics and Statistics, Nantong University, China"
+  - family-names: Wu
+    given-names: Jiali
+    affiliation: "School of Mathematics and Statistics, Nantong University, China"
+  - family-names: Cosme Llópez
+    given-names: Enric
+    affiliation: "Departament de Matemàtiques, Universitat de València, Spain"
+doi: 10.5281/zenodo.23858263
+license: MIT
+repository-code: "https://github.com/encosllo/gap/tree/main/projects/noninner-automorphisms"
+keywords:
+  - GAP
+  - finite p-groups
+  - noninner automorphism
+  - SmallGroups library
+preferred-citation:
+  type: article
+  title: "The noninner automorphism conjecture for finite p-groups"
+  authors:
+    - family-names: Gong
+      given-names: Lü
+    - family-names: Chen
+      given-names: Jiaye
+    - family-names: Wu
+      given-names: Jiali
+    - family-names: Cosme Llópez
+      given-names: Enric

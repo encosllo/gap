@@ -1,0 +1,16 @@
+CUBIC [ 8, 3 ]
+CUBIC [ 8, 4 ]
+ORDER 8: 2 nonabelian groups, least depths [ [ 3, 2 ] ]
+ORDER 16: 9 nonabelian groups, least depths [ [ 2, 9 ] ]
+ORDER 27: 2 nonabelian groups, least depths [ [ 2, 2 ] ]
+CUBIC [ 32, 8 ]
+CUBIC [ 32, 50 ]
+ORDER 32: 44 nonabelian groups, least depths [ [ 2, 42 ], [ 3, 2 ] ]
+ORDER 64: 256 nonabelian groups, least depths [ [ 2, 256 ] ]
+ORDER 81: 10 nonabelian groups, least depths [ [ 2, 10 ] ]
+ORDER 125: 2 nonabelian groups, least depths [ [ 2, 2 ] ]
+TOTAL 325 nonabelian groups
+FAILURES rec(
+  A := [  ],
+  B := [  ] )
+FINAL

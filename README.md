@@ -16,6 +16,7 @@ citation metadata, scripts and logs. A project can be copied out of the reposito
 | [`automizer-sporadic`](projects/automizer-sporadic) | L. Gong, Y. Yan, E. Cosme Llópez, *Recognition of All Sporadic Simple Groups by Proper-Subgroup Automizer Spectra* | — |
 | [`derived-automorphisms`](projects/derived-automorphisms) | L. Gong, Y. Yan, E. Cosme Llópez, *Derived automorphisms of finite groups* | `encosllo/derived-automorphisms-gap` |
 | [`derived-norm`](projects/derived-norm) | L. Gong, B. Wang, E. Cosme Llópez, *The derived norm of $\mathcal H$-subgroups in finite groups* | `encosllo/derived-norm-gap` |
+| [`noninner-automorphisms`](projects/noninner-automorphisms) | L. Gong, J. Chen, J. Wu, E. Cosme Llópez, *The noninner automorphism conjecture for finite $p$-groups* | — |
 | [`residual-defect`](projects/residual-defect) | L. Gong, Y. Yan, E. Cosme Llópez, *Residual Subnormal Defect Two: Affine Criteria and Extremal Fitting Height* | `encosllo/residual-defect-gap` |
 
 The previous repositories are archived; their full history is preserved here.

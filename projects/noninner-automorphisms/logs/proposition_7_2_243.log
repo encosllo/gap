@@ -1,0 +1,6 @@
+ORDER 243: 4 configurations, 24 lifts modulo conjugation by S
+FAILURES rec(
+  M := [  ],
+  Q := [  ],
+  SG := [  ] )
+FINAL

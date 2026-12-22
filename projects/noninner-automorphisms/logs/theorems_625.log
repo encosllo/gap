@@ -1,0 +1,6 @@
+ORDER 625: 10 nonabelian groups, least depths [ [ 2, 10 ] ]
+TOTAL 10 nonabelian groups
+FAILURES rec(
+  A := [  ],
+  B := [  ] )
+FINAL

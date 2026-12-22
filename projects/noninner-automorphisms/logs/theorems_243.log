@@ -1,0 +1,6 @@
+ORDER 243: 60 nonabelian groups, least depths [ [ 2, 60 ] ]
+TOTAL 60 nonabelian groups
+FAILURES rec(
+  A := [  ],
+  B := [  ] )
+FINAL

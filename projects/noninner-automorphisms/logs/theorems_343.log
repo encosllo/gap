@@ -1,0 +1,6 @@
+ORDER 343: 2 nonabelian groups, least depths [ [ 2, 2 ] ]
+TOTAL 2 nonabelian groups
+FAILURES rec(
+  A := [  ],
+  B := [  ] )
+FINAL

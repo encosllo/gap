@@ -1,0 +1,13 @@
+LEMMA32 [ 8, 4 ] |Q| = 1, 1 subgroups S
+ORDER 8: 2 nonabelian groups, 3 pairs (G, S) with cyclic centre
+ORDER 16: 9 nonabelian groups, 7 pairs (G, S) with cyclic centre
+ORDER 27: 2 nonabelian groups, 5 pairs (G, S) with cyclic centre
+LEMMA32 [ 32, 8 ] |Q| = 2, 1 subgroups S
+LEMMA32 [ 32, 50 ] |Q| = 2, 5 subgroups S
+ORDER 32: 44 nonabelian groups, 28 pairs (G, S) with cyclic centre
+ORDER 64: 256 nonabelian groups, 88 pairs (G, S) with cyclic centre
+ORDER 81: 10 nonabelian groups, 9 pairs (G, S) with cyclic centre
+ORDER 125: 2 nonabelian groups, 7 pairs (G, S) with cyclic centre
+PAIRS [  ]
+LEMMA32 GROUPS [ [ 8, 4 ], [ 32, 8 ], [ 32, 50 ] ]
+FINAL

@@ -1,0 +1,24 @@
+Run of run_checks.sh, 4 jobs in parallel, started 2026-12-22 16:20:17 CET
+Machine: MacBook Air, Apple M2, 8 cores, 8 GB RAM
+System: macOS 27.0.1 (arm64)
+Software: GAP 4.16.1, SmallGrp 1.7.0
+
+theorems_343.log                            0 min  1 s
+theorems_625.log                            0 min  2 s
+theorems_243.log                            0 min  4 s
+theorems_1-125.log                          0 min 10 s
+proposition_7_2_729_part1of4.log            0 min 22 s
+proposition_7_2_243.log                     0 min  3 s
+section_3_1-125.log                         0 min  2 s
+section_3_128.log                           0 min  7 s
+section_3_243.log                           0 min  1 s
+section_3_343.log                           0 min  1 s
+section_3_625.log                           0 min  1 s
+section_3_729.log                           0 min  3 s
+section_3_3125.log                          0 min  1 s
+remark_7_4.log                              0 min  1 s
+example_a_2.log                             0 min  1 s
+proposition_7_2_729_part2of4.log            0 min 59 s
+proposition_7_2_729_part3of4.log            1 min  4 s
+proposition_7_2_729_part4of4.log            1 min  4 s
+Finished 2026-12-22 16:21:32 CET, total 1 min

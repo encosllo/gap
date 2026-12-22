@@ -1,0 +1,6 @@
+ORDER 729: 30 configurations, 540 lifts modulo conjugation by S
+FAILURES rec(
+  M := [  ],
+  Q := [  ],
+  SG := [  ] )
+FINAL

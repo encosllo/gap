@@ -1,0 +1,3 @@
+|E| = 32, E/V = [ 8, 4 ], dim H^1(P,V) = 1, dim H^1(P/N,V) = 1, [d(E), d(E/U), d(E/V)] = [ 2, 2, 2 ]
+FAILURES [  ]
+FINAL
