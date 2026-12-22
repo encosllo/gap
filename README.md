@@ -64,5 +64,6 @@ The code of each project is released under the MIT License and its logs under CC
 
 To cite the code of a paper, cite the paper and use the `CITATION.cff` of its project. The repository
 is archived on Zenodo: [10.5281/zenodo.23858263](https://doi.org/10.5281/zenodo.23858263) always resolves
-to the latest version, and [10.5281/zenodo.23858264](https://doi.org/10.5281/zenodo.23858264) is version
-1.0.0.
+to the latest version, and its page lists the DOI of each version. Version 1.0.0
+([10.5281/zenodo.23858264](https://doi.org/10.5281/zenodo.23858264)) does not contain the project
+`noninner-automorphisms`, which was added in version 1.1.0.

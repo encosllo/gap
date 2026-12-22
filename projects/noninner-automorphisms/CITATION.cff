@@ -6,15 +6,19 @@ authors:
   - family-names: Gong
     given-names: Lü
     affiliation: "School of Mathematics and Statistics, Nantong University, China"
+    orcid: "https://orcid.org/0000-0002-2819-2820"
   - family-names: Chen
     given-names: Jiaye
     affiliation: "School of Mathematics and Statistics, Nantong University, China"
+    orcid: "https://orcid.org/0009-0002-6064-4353"
   - family-names: Wu
     given-names: Jiali
     affiliation: "School of Mathematics and Statistics, Nantong University, China"
+    orcid: "https://orcid.org/0009-0004-0794-9910"
   - family-names: Cosme Llópez
     given-names: Enric
     affiliation: "Departament de Matemàtiques, Universitat de València, Spain"
+    orcid: "https://orcid.org/0000-0001-8618-7328"
 doi: 10.5281/zenodo.23858263
 license: MIT
 repository-code: "https://github.com/encosllo/gap/tree/main/projects/noninner-automorphisms"

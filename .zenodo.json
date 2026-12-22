@@ -5,12 +5,12 @@
   "access_right": "open",
   "license": "MIT",
   "creators": [
-    {"name": "Gong, Lü", "affiliation": "School of Mathematics and Statistics, Nantong University, China"},
+    {"name": "Gong, Lü", "affiliation": "School of Mathematics and Statistics, Nantong University, China", "orcid": "0000-0002-2819-2820"},
     {"name": "Yan, Yan", "affiliation": "School of Mathematics and Statistics, Nantong University, China"},
     {"name": "Wang, Bo", "affiliation": "School of Mathematics and Statistics, Nantong University, China"},
-    {"name": "Chen, Jiaye", "affiliation": "School of Mathematics and Statistics, Nantong University, China"},
-    {"name": "Wu, Jiali", "affiliation": "School of Mathematics and Statistics, Nantong University, China"},
-    {"name": "Cosme Llópez, Enric", "affiliation": "Departament de Matemàtiques, Universitat de València, Spain"}
+    {"name": "Chen, Jiaye", "affiliation": "School of Mathematics and Statistics, Nantong University, China", "orcid": "0009-0002-6064-4353"},
+    {"name": "Wu, Jiali", "affiliation": "School of Mathematics and Statistics, Nantong University, China", "orcid": "0009-0004-0794-9910"},
+    {"name": "Cosme Llópez, Enric", "affiliation": "Departament de Matemàtiques, Universitat de València, Spain", "orcid": "0000-0001-8618-7328"}
   ],
   "keywords": ["GAP", "finite groups", "computational group theory"]
 }
